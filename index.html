@@ -90,7 +90,7 @@ section{padding-block:96px}
 .hero .note span{display:inline-flex;align-items:center;gap:6px}
 .hero .note svg{color:var(--primary);width:16px;height:16px}
 .hero-visual{position:relative;padding-bottom:40px}
-.hero-visual .phone{position:absolute;right:-8px;bottom:0;width:30%;min-width:140px}
+.hero-visual .phone{position:absolute;right:-1%;bottom:0;width:23%;min-width:92px}
 @media (max-width:960px){.hero-grid{grid-template-columns:1fr}.hero-visual{max-width:640px}}
 
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1000px;margin:64px auto 0}
@@ -102,21 +102,32 @@ section{padding-block:96px}
 .tile .sub{font-size:.8rem;color:var(--fg2)}
 @media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:16px 12px 18px}}
 
-.laptop{width:100%}
-.laptop .lid{background:#0c110d;border:1px solid #2b342d;border-radius:16px 16px 4px 4px;padding:2.2% 2.2% 2.6%;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.03) inset}
-.laptop .base{height:clamp(10px,2.2vw,16px);margin-inline:-6%;background:linear-gradient(#3a443c,#151a16);border-radius:2px 2px 14px 14px;position:relative}
-.laptop .base::after{content:"";position:absolute;left:42%;right:42%;top:0;height:35%;background:#0b0f0c;border-radius:0 0 8px 8px}
-.screen{position:relative;overflow:hidden;background:var(--bg);border-radius:4px}
-.laptop .screen{aspect-ratio:16/9}
+.laptop{width:100%;container-type:inline-size}
+.laptop .lid{position:relative;background:#050506;border-radius:2.6cqw 2.6cqw .9cqw .9cqw;padding:2.1cqw 1.5cqw 1.9cqw;box-shadow:0 0 0 .28cqw #34373b,0 0 0 .4cqw #121315,inset 0 0 0 .12cqw rgba(255,255,255,.06),0 40px 80px -30px rgba(0,0,0,.85)}
+.laptop .lid::before{content:"";position:absolute;top:.75cqw;left:50%;width:.6cqw;height:.6cqw;margin-left:-.3cqw;border-radius:50%;background:radial-gradient(circle at 35% 35%,#3a4a5e,#0b0d10 70%)}
+.laptop .base{position:relative;height:2.1cqw;margin-inline:-3.2%;background:linear-gradient(180deg,#5b5f65 0%,#2f3236 22%,#1c1e21 60%,#0e0f11 100%);border-radius:.3cqw .3cqw 2.2cqw 2.2cqw / .3cqw .3cqw 1.8cqw 1.8cqw;box-shadow:0 1.2cqw 2.4cqw -1cqw rgba(0,0,0,.9)}
+.laptop .base::before{content:"";position:absolute;inset:0 0 auto;height:.18cqw;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35) 20%,rgba(255,255,255,.35) 80%,transparent)}
+.laptop .base::after{content:"";position:absolute;left:43%;right:43%;top:0;height:42%;background:linear-gradient(#111214,#26282b);border-radius:0 0 1cqw 1cqw}
+.screen{position:relative;overflow:hidden;background:var(--bg)}
+.laptop .screen{aspect-ratio:16/9;border-radius:.5cqw}
 .screen img.shot{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:top left;display:block}
 .combo{position:relative;padding-bottom:40px;width:100%;max-width:680px}
-.combo .phone{position:absolute;right:-8px;bottom:0;width:28%;min-width:120px}
-.phone{background:#0c110d;border:1px solid #333d35;border-radius:15% / 7.2%;padding:3.4%;box-shadow:0 30px 60px -20px rgba(0,0,0,.85)}
-.phone .screen{aspect-ratio:1206/2436;border-radius:12% / 5.9%}
-.phone .screen::before{content:"";position:absolute;z-index:5;top:1.6%;left:36%;right:36%;height:3.4%;background:#000;border-radius:20px}
-.scaler{position:absolute;top:0;left:0;transform-origin:0 0}
-.laptop .scaler{width:1000px;height:625px}
-.phone .scaler{width:300px;height:640px}
+.combo .phone{position:absolute;right:-1%;bottom:0;width:23%;min-width:92px}
+
+.phone{container-type:inline-size;filter:drop-shadow(0 28px 40px rgba(0,0,0,.55))}
+.device{position:relative;aspect-ratio:70.6/146.6;border-radius:16.5cqw;border:1cqw solid transparent;background:linear-gradient(#000,#000) padding-box,linear-gradient(140deg,#b9bdc3 0%,#5d6168 14%,#2b2e33 30%,#8e9298 48%,#2a2d31 66%,#6f737a 84%,#c3c7cc 100%) border-box;box-shadow:inset 0 0 0 .45cqw #16171a,0 0 0 .25cqw rgba(0,0,0,.6)}
+.device::before{content:"";position:absolute;left:-1.9cqw;top:17%;width:.9cqw;height:5.5%;border-radius:.6cqw 0 0 .6cqw;background:linear-gradient(90deg,#55595f,#9a9ea4);box-shadow:0 13cqw 0 0 #7d8187,0 26cqw 0 0 #7d8187}
+.device::after{content:"";position:absolute;right:-1.9cqw;top:27%;width:.9cqw;height:12%;border-radius:0 .6cqw .6cqw 0;background:linear-gradient(90deg,#9a9ea4,#55595f)}
+.device .screen{position:absolute;inset:2.6cqw;border-radius:13.6cqw;background:var(--sb,#070f09);transform:translateZ(0)}
+.device .screen img.shot{inset:12.6cqw 0 0;height:auto;bottom:0}
+.device .screen::after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;border-radius:inherit;background:linear-gradient(118deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 28%,transparent 42%);box-shadow:inset 0 0 0 .3cqw rgba(0,0,0,.65)}
+.sbar{position:absolute;inset:0 0 auto;height:12.6cqw;z-index:4;display:flex;align-items:center;justify-content:space-between;padding:1cqw 8cqw 0 10.5cqw;color:var(--sbc,#fff);font:600 4.3cqw/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",var(--body);letter-spacing:.01em}
+.sbar svg{height:3.2cqw;width:auto;display:block}
+.sbar .ic{display:flex;align-items:center;gap:1.4cqw}
+.island{position:absolute;top:2.6cqw;left:50%;width:30cqw;height:8.8cqw;margin-left:-15cqw;border-radius:5cqw;background:#000;z-index:5;box-shadow:inset 0 0 0 .2cqw #0d0d0f}
+.island::after{content:"";position:absolute;right:3.2cqw;top:50%;width:3cqw;height:3cqw;margin-top:-1.5cqw;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2b3a55,#07080b 65%)}
+.homebar{position:absolute;left:50%;bottom:2.2cqw;width:34cqw;height:1.3cqw;margin-left:-17cqw;border-radius:1cqw;background:rgba(255,255,255,.82);z-index:5}
+.light .homebar{background:rgba(0,0,0,.75)}
 
 .tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-bottom:36px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
 .tabs::-webkit-scrollbar{display:none}
@@ -133,7 +144,7 @@ section{padding-block:96px}
 .checks li{display:flex;gap:12px;color:var(--fg2)}
 .checks li svg{color:var(--primary);margin-top:2px;width:20px;height:20px}
 .panel-visual{display:flex;justify-content:center}
-.panel-visual .phone{width:min(290px,70%)}
+.panel-visual .phone{width:min(250px,60%)}
 .panel-visual .laptop{max-width:680px}
 .fade{animation:fade .45s ease both}
 @keyframes fade{from{opacity:.25;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -157,13 +168,13 @@ section{padding-block:96px}
 .zig .lead{margin-bottom:26px}
 .zig .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .zig-visual{display:flex;justify-content:center;position:relative}
-.zig-visual .phone{width:min(280px,62%)}
+.zig-visual .phone{width:min(250px,58%)}
 @media (max-width:900px){.zig{grid-template-columns:1fr;gap:40px}.zig.rev .zig-text{order:0}}
 .glow{position:absolute;inset:10%;background:radial-gradient(closest-side,rgba(40,215,113,.18),transparent);filter:blur(10px);z-index:-1}
 .brands{display:flex;justify-content:center;align-items:flex-end;gap:0;width:100%}
-.brands .phone{width:min(200px,36%)}
+.brands .phone{width:min(190px,33%)}
 .brands .phone:nth-child(1){transform:rotate(-6deg) translate(18%,6%)}
-.brands .phone:nth-child(2){z-index:2;width:min(220px,40%)}
+.brands .phone:nth-child(2){z-index:2;width:min(210px,37%)}
 .brands .phone:nth-child(3){transform:rotate(6deg) translate(-18%,6%)}
 
 .testi{columns:3 320px;column-gap:16px}
@@ -212,6 +223,10 @@ footer{border-top:1px solid var(--line);padding-block:48px 40px;color:var(--fg2)
 .foot h4{font-family:var(--body);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--fg3);margin-bottom:14px}
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .foot a:hover{color:var(--fg)}
+.foot .social{display:flex;gap:10px;margin-top:6px}
+.foot .social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--paper);color:var(--fg2);transition:color .15s,border-color .15s,transform .15s}
+.foot .social a:hover{color:var(--primary);border-color:rgba(40,215,113,.5);transform:translateY(-2px)}
+.foot .social svg{width:18px;height:18px}
 .copy{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--fg3);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media (max-width:760px){.foot{grid-template-columns:1fr 1fr}}
 
@@ -231,7 +246,7 @@ footer{border-top:1px solid var(--line);padding-block:48px 40px;color:var(--fg2)
 .feat span{color:var(--fg2);font-size:.92rem}
 .feat .soon{font-size:.7rem;font-weight:700;color:#ffd666;margin-left:6px;letter-spacing:.06em;text-transform:uppercase}
 .cat-visual{display:flex;justify-content:center}
-.cat-visual .phone{width:min(280px,64%)}
+.cat-visual .phone{width:min(250px,60%)}
 @media (max-width:900px){.cat-grid{grid-template-columns:1fr;gap:36px}.cat.rev .cat-visual{order:0}}
 @media (max-width:520px){.feats{grid-template-columns:1fr}}
 
@@ -294,7 +309,12 @@ input[type=range]{width:100%;accent-color:var(--primary);height:28px}
       </div>
       <div><h4>Proizvod</h4><ul><li><a href="#funkcije">Funkcije</a></li><li><a href="#cenovnik">Cenovnik</a></li><li><a href="#pocetna" data-scroll="brend">Rebranding</a></li><li><a href="#cenovnik">White label</a></li></ul></div>
       <div><h4>Kompanija</h4><ul><li><a href="#pocetna" data-scroll="iskustva">Iskustva</a></li><li><a href="#pocetna">Blog</a></li><li><a href="#pocetna">O nama</a></li><li><a href="#pocetna">Kontakt</a></li></ul></div>
-      <div><h4>Kontakt</h4><ul><li>support@myfitworld.net</li><li>+381 64 567 6297</li><li>Instagram · Facebook · LinkedIn · YouTube</li></ul></div>
+      <div><h4>Kontakt</h4><ul><li>support@myfitworld.net</li><li>+381 64 567 6297</li><li class="social">
+          <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21.5v-8.2h2.8l.4-3.3h-3.2V7.9c0-.9.3-1.6 1.6-1.6h1.7V3.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3.3h2.8v8.2z"/></svg></a>
+          <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 3.3a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM3.4 9.2h3.6v11.5H3.4zM9.3 9.2h3.4v1.6h.1c.5-.9 1.7-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3z"/></svg></a>
+          <a href="#" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M22.5 7.3a2.8 2.8 0 0 0-2-2c-1.7-.5-8.5-.5-8.5-.5s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 9 1 12 1 12s0 3 .5 4.7a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2C23 15 23 12 23 12s0-3-.5-4.7zM9.8 15.2V8.8l5.6 3.2z"/></svg></a>
+        </li></ul></div>
     </div>
     <div class="copy"><span>© 2026 MyFitWorld</span><span>Privatnost · Uslovi korišćenja</span></div>
   </div>
@@ -334,7 +354,9 @@ const REG="https://app.myfitworld.net/auth/register";
 
 const img=n=>`<img class="shot" src="shots/${n}.webp" alt="" decoding="async">`;
 const lap=n=>`<div class="laptop" aria-hidden="true"><div class="lid"><div class="screen">${img(n)}</div></div><div class="base"></div></div>`;
-const tel=n=>`<div class="phone" aria-hidden="true"><div class="screen">${img(n)}</div></div>`;
+const SB={"demo-brand-forma":["#ffffff","#000"],"demo-brand-atlas":["#05080f","#fff"],"demo-brand-pulse":["#110b09","#fff"]};
+const SBAR=`<span>9:41</span><span class="ic"><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="5" y="5.5" width="3" height="6.5" rx=".8"/><rect x="10" y="3" width="3" height="9" rx=".8"/><rect x="15" y="0" width="3" height="12" rx=".8"/></svg><svg viewBox="0 0 16 12" fill="currentColor"><path d="M8 2.3c2.3 0 4.4.9 6 2.4l1.3-1.4A10.6 10.6 0 0 0 8 .4C5.2.4 2.6 1.5.7 3.3L2 4.7a8.6 8.6 0 0 1 6-2.4zm0 3.8c1.3 0 2.5.5 3.4 1.3l1.3-1.4A6.8 6.8 0 0 0 8 4.2 6.8 6.8 0 0 0 3.3 6l1.3 1.4c.9-.8 2.1-1.3 3.4-1.3zM8 12l2.3-2.5a3.3 3.3 0 0 0-4.6 0z"/></svg><svg viewBox="0 0 27 12" fill="none"><rect x=".6" y=".6" width="22.8" height="10.8" rx="3.2" stroke="currentColor" stroke-opacity=".45" stroke-width="1.1"/><rect x="2.4" y="2.4" width="17" height="7.2" rx="1.8" fill="currentColor"/><path d="M25.2 4.1v3.8c.8-.3 1.3-1 1.3-1.9s-.5-1.6-1.3-1.9z" fill="currentColor" fill-opacity=".45"/></svg></span>`;
+const tel=n=>{const [bg,fg]=SB[n]||["#070f09","#fff"];return `<div class="phone${fg==="#000"?" light":""}" aria-hidden="true"><div class="device"><div class="screen" style="--sb:${bg};--sbc:${fg}"><div class="sbar">${SBAR}</div><i class="island"></i>${img(n)}<i class="homebar"></i></div></div></div>`;};
 const combo=(l,p)=>`<div class="combo">${lap(l)}${tel(p)}</div>`;
 const brands=()=>`<div class="brands">${tel("demo-brand-pulse")}${tel("demo-brand-forma")}${tel("demo-brand-atlas")}</div>`;
 
@@ -385,7 +407,7 @@ const HOME=`
   </div>
   <div class="hero-visual">${lap("trainer-performance")}${tel("phone-workout-edit")}</div>
  </div>
- <div class="stats">${[["Zajednica","10.000+","trenera i klijenata",true,"var(--primary)"],["Gradovi","50+","od Beograda do Dubaija",false,"var(--accent)"],["Moduli","15","u jednom sistemu",false,"var(--c-program)"],["Platforme","3","iOS, Android i web",false,"var(--c-nutrition)"]].map(([c,f,s,em,dot])=>`<div class="tile"><span class="cap"><i style="background:${dot}"></i>${c}</span><span class="fig${em?" em":""}">${f}</span><span class="sub">${s}</span></div>`).join("")}</div>
+ <div class="stats">${[["Zajednica","10.000+","trenera i klijenata",true,"var(--primary)"],["Gradovi","50+","od Beograda do Dubaija",false,"var(--accent)"],["Moduli","15","u jednom sistemu",false,"var(--c-program)"],["Platforma","Web","telefon, tablet i računar",false,"var(--c-nutrition)"]].map(([c,f,s,em,dot])=>`<div class="tile"><span class="cap"><i style="background:${dot}"></i>${c}</span><span class="fig${em?" em":""}">${f}</span><span class="sub">${s}</span></div>`).join("")}</div>
 </div></section>
 
 <section id="sve"><div class="wrap">
@@ -450,7 +472,7 @@ const HOME=`
  <div class="plans">
   <div class="plan"><h3>Personalni treneri</h3><div class="price">17,49 € <small>/ mesečno</small></div><p>Od 0 do 12 aktivnih klijenata. Cena raste tek kad raste i posao.</p><a class="btn btn-ghost" href="#cenovnik">Izračunaj cenu</a></div>
   <div class="plan hl"><h3>Teretane i studiji</h3><div class="price">79 € <small>/ mesečno</small></div><p>Do 80 članova. Ceo tim, recepcija i analitika.</p><a class="btn btn-cta" href="${REG}">Probaj besplatno 7 dana</a></div>
-  <div class="plan"><h3>White label</h3><div class="price" style="font-size:2rem">Po ponudi</div><p>Aplikacija pod tvojim imenom na App Store i Google Play.</p><a class="btn btn-ghost" href="#pocetna" data-scroll="demo">Zatraži ponudu</a></div>
+  <div class="plan"><h3>White label</h3><div class="price" style="font-size:2rem">Po ponudi</div><p>Aplikacija pod tvojim imenom, na tvom domenu.</p><a class="btn btn-ghost" href="#pocetna" data-scroll="demo">Zatraži ponudu</a></div>
  </div>
 </div></section>
 
@@ -466,7 +488,7 @@ const CATS=[
  {id:"zakazuj",e:"Zakazuj i naplaćuj",h:"Termini, članarine i pult. Bez jurenja.",v:()=>combo("trainer-schedule","phone-booking-calendar"),rev:true,f:[["cal","Booking i kalendar","Online zakazivanje, kapaciteti i zauzetost."],["card","Članarine i naplata","Paketi, obnove i sve uplate po tipu."],["key","Recepcija i ključići","Check-in, ormarići i prodaja na pultu."],["zap","Automatizacije","Podsetnici i potvrde push porukom i mejlom."]]},
  {id:"komuniciraj",e:"Komuniciraj",h:"Blizu klijenta, bez stalnih poruka.",v:()=>tel("phone-chat"),f:[["chat","Chat i grupe","Pojedinačni i grupni chat, sa sadržajem."],["bell","Centar obaveštenja","Sve što traži tvoju pažnju na jednom mestu."],["doc","Dokumenta","Klijent čita i potpisuje u aplikaciji."],["users","Grupe klijenata","Jedan trening celoj grupi u jednom koraku."]]},
  {id:"rasti",e:"Rasti",h:"Brojevi i proizvodi koji donose prihod.",v:()=>lap("trainer-performance-trainers"),rev:true,f:[["chart","Analitika","Prihod po klijentu, treneru i terminu, MRR i ARR."],["store","Marketplace","Prodaj programe, planove ishrane i kurseve."],["play","Edukacije i kursevi","Video lekcije, moduli i kursevi."],["globe","Javna stranica","Tvoja ponuda na sopstvenoj adresi, sa QR kodom."]]},
- {id:"brend",e:"Tvoj brend",h:"Aplikacija koja izgleda kao ti.",v:()=>brands(),f:[["brush","Rebranding","Logo, boje i pozadina. Uključeno u svaki paket."],["tag","White label","Tvoja aplikacija na App Store i Google Play."],["target","Paketi (Bundles)","Spajanje programa, ishrane i termina u jednu ponudu.",true],["home","Ikonica na telefonu","Klijent otvara tvoju aplikaciju, ne našu."]]}
+ {id:"brend",e:"Tvoj brend",h:"Aplikacija koja izgleda kao ti.",v:()=>brands(),f:[["brush","Rebranding","Logo, boje i pozadina. Uključeno u svaki paket."],["tag","White label","Aplikacija pod tvojim imenom, na tvom domenu."],["target","Paketi (Bundles)","Spajanje programa, ishrane i termina u jednu ponudu.",true],["home","Ikonica na telefonu","Klijent otvara tvoju aplikaciju, ne našu."]]}
 ];
 const FEATURES=`
 <section class="page-hero"><div class="wrap">
@@ -497,7 +519,7 @@ const PRICING=`
 <section><div class="wrap">
  <div class="plans" style="grid-template-columns:1fr 1fr">
   <div class="plan"><span class="eyebrow">Rebranding</span><h3>Uključen u svaki paket</h3><p>Tvoj logo, boje i pozadina u aplikaciji tvojih klijenata.</p></div>
-  <div class="plan hl"><span class="eyebrow">White label</span><h3>Tvoja aplikacija, tvoje ime</h3><p>Objava na App Store i Google Play, MyFitWorld tehnologija u pozadini. Za veće biznise i lance.</p><a class="btn btn-ghost" href="#pocetna" data-scroll="demo">Zatraži ponudu</a></div>
+  <div class="plan hl"><span class="eyebrow">White label</span><h3>Tvoja aplikacija, tvoje ime</h3><p>Tvoja web aplikacija na tvom domenu, MyFitWorld tehnologija u pozadini. Za veće biznise i lance.</p><a class="btn btn-ghost" href="#pocetna" data-scroll="demo">Zatraži ponudu</a></div>
  </div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
@@ -505,7 +527,7 @@ const PRICING=`
  <div class="faq">
   <details><summary>Kako se računa cena?</summary><p>Personalni treneri plaćaju prema broju aktivnih klijenata, a teretane i studiji prema broju članova. Kad posao raste, prelaziš u sledeći razred.</p></details>
   <details><summary>Da li je brendirana aplikacija uključena?</summary><p>Da. Rebranding (logo, boje, pozadina) je deo svakog standardnog paketa.</p></details>
-  <details><summary>Koja je razlika između Rebrandinga i White labela?</summary><p>Rebranding je MyFitWorld u tvojim bojama. White label je posebna aplikacija pod tvojim imenom u prodavnicama aplikacija.</p></details>
+  <details><summary>Koja je razlika između Rebrandinga i White labela?</summary><p>Rebranding je MyFitWorld u tvojim bojama. White label je posebna aplikacija pod tvojim imenom, na tvom domenu.</p></details>
   <details><summary>Da li klijenti sami zakazuju termine?</summary><p>Da, preko šablona termina koje podesiš: trajanje, kapacitet, cena i lokacija.</p></details>
  </div>
 </div></section>
