@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://myfitworld.net/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://myfitworld.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myfitworld.net/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myfitworld.net/"/>
+  </url>
+  <url>
+    <loc>https://myfitworld.net/en/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://myfitworld.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myfitworld.net/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myfitworld.net/"/>
+  </url>
+  <url>
+    <loc>https://myfitworld.net/funkcije/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://myfitworld.net/funkcije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myfitworld.net/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myfitworld.net/funkcije/"/>
+  </url>
+  <url>
+    <loc>https://myfitworld.net/en/features/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://myfitworld.net/funkcije/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myfitworld.net/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myfitworld.net/funkcije/"/>
+  </url>
+  <url>
+    <loc>https://myfitworld.net/cenovnik/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://myfitworld.net/cenovnik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myfitworld.net/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myfitworld.net/cenovnik/"/>
+  </url>
+  <url>
+    <loc>https://myfitworld.net/en/pricing/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://myfitworld.net/cenovnik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myfitworld.net/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myfitworld.net/cenovnik/"/>
+  </url>
+</urlset>
