@@ -452,3 +452,6 @@ figure.crop img{display:block;width:100%;height:auto}
 .combo2 .ph2 .phone{position:relative;right:auto;bottom:auto}
 .combo2 .ph2{width:42%}
 header.top.open .mobile-menu{display:block!important}
+.trust .logo-row a{color:rgba(255,255,255,.62);transition:color .15s}
+.trust .logo-row a:nth-child(-n+3){color:rgba(255,255,255,.88)}
+.trust .logo-row a:hover{color:var(--primary-light)}
