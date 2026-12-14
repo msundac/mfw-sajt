@@ -1,8 +1,11 @@
 (function(){
 const top=document.getElementById("top");
 const menuBtn=document.getElementById("menuBtn");
-if(menuBtn)menuBtn.addEventListener("click",()=>{top.classList.toggle("open");menuBtn.setAttribute("aria-expanded",top.classList.contains("open"));});
-document.querySelectorAll(".mobile-menu a").forEach(a=>a.addEventListener("click",()=>top.classList.remove("open")));
+const panel=document.getElementById("menuPanel");
+const setMenu=o=>{if(!panel)return;panel.hidden=!o;menuBtn.setAttribute("aria-expanded",o);top.classList.toggle("open",o);};
+if(menuBtn)menuBtn.addEventListener("click",()=>setMenu(panel.hidden));
+if(panel)panel.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false);});
 
 const tabs=[...document.querySelectorAll("#tabs .tab")];
 if(tabs.length){
