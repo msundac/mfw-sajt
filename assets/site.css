@@ -8,7 +8,7 @@ img{max-width:100%}
   --line:rgba(145,158,171,.2);
   --fg:#ffffff;
   --fg2:rgba(255,255,255,.68);
-  --fg3:rgba(255,255,255,.45);
+  --fg3:rgba(255,255,255,.5);
   --primary:#28d771; --primary-dark:#00a953; --primary-light:#6bea93;
   --accent:#27a9f1;
   --cta:linear-gradient(90deg,#28d771 0%,#27a9f1 100%);
