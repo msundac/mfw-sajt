@@ -12,17 +12,30 @@ const tabs=[...document.querySelectorAll("#tabs .tab")];
 if(tabs.length){
  const panels=tabs.map(t=>document.getElementById(t.getAttribute("aria-controls")));
  const sec=document.getElementById("tabs").closest("section");
- let cur=0,timer=null;
+ let cur=0,timer=null,stopped=false,visible=false;
+ const canAuto=matchMedia("(hover: hover) and (pointer: fine)").matches&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(!canAuto)sec.classList.add("paused");
  const show=(i,user)=>{
   cur=i;
   tabs.forEach((t,j)=>{t.setAttribute("aria-selected",j===i);t.tabIndex=j===i?0:-1;if(j===i){const p=t.querySelector(".prog");p.style.animation="none";p.offsetWidth;p.style.animation="";}});
   panels.forEach((p,j)=>{p.hidden=j!==i;if(j===i){p.classList.remove("fade");p.offsetWidth;p.classList.add("fade");}});
   if(user)tabs[i].scrollIntoView({block:"nearest",inline:"nearest"});
  };
- const start=()=>{clearInterval(timer);if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;timer=setInterval(()=>{if(!sec.classList.contains("paused"))show((cur+1)%tabs.length)},6000);};
- tabs.forEach((t,i)=>t.addEventListener("click",()=>{show(i,true);start();}));
- sec.addEventListener("mouseenter",()=>sec.classList.add("paused"));
- sec.addEventListener("mouseleave",()=>sec.classList.remove("paused"));
+ const stop=()=>{stopped=true;clearInterval(timer);sec.classList.add("paused");};
+ const start=()=>{clearInterval(timer);if(!canAuto||stopped||!visible)return;timer=setInterval(()=>{if(!sec.classList.contains("hover"))show((cur+1)%tabs.length)},6000);};
+ tabs.forEach((t,i)=>{
+  t.addEventListener("click",()=>{show(i,true);stop();});
+  t.addEventListener("keydown",e=>{
+   const k=e.key;let n=null;
+   if(k==="ArrowRight")n=(cur+1)%tabs.length;else if(k==="ArrowLeft")n=(cur-1+tabs.length)%tabs.length;else if(k==="Home")n=0;else if(k==="End")n=tabs.length-1;
+   if(n===null)return;e.preventDefault();show(n,true);tabs[n].focus();stop();
+  });
+ });
+ panels.forEach(p=>p&&p.addEventListener("click",stop));
+ sec.addEventListener("focusin",stop);
+ sec.addEventListener("mouseenter",()=>sec.classList.add("hover"));
+ sec.addEventListener("mouseleave",()=>sec.classList.remove("hover"));
+ if("IntersectionObserver" in window){new IntersectionObserver(es=>{visible=es[0].isIntersecting;visible?start():clearInterval(timer);},{threshold:.35}).observe(sec);}else{visible=true;}
  show(0);start();
 }
 

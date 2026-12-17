@@ -475,3 +475,19 @@ header.top.open .mobile-menu{display:block!important}
 .legal-body strong{color:var(--fg)}
 .legal-body mark{background:rgba(255,196,0,.18);color:#ffd54a;padding:0 4px;border-radius:3px}
 .legal-updated{margin-top:14px;color:var(--fg3);font-size:.92rem}
+section[style*="padding-top:0"]{scroll-margin-top:76px}
+.hover .tab .prog{animation-play-state:paused}
+.paused .tab .prog{animation:none;width:0}
+@media (max-width:880px){.nav-right .btn-sm{display:inline-flex}.nav-right .lang{display:none}}
+@media (max-width:420px){.nav{gap:12px}.nav-right{gap:8px}.nav-right .btn-sm{height:38px;padding:0 12px;font-size:.84rem}}
+@media (max-width:700px){
+.probs,#iskustva .testi{display:flex;columns:auto;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:2px 20px 14px;scroll-padding-inline:20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.probs::-webkit-scrollbar,#iskustva .testi::-webkit-scrollbar{display:none}
+.probs>.pr{flex:0 0 86%;scroll-snap-align:start}
+#iskustva .testi>.qbox{flex:0 0 86%;margin:0;scroll-snap-align:start}
+#unapredjenja .numgrid{grid-template-columns:1fr 1fr;gap:10px}
+#unapredjenja .numgrid li{padding:16px}
+#unapredjenja .numgrid strong{font-size:.95rem}
+#unapredjenja .numgrid li span:last-child{font-size:.86rem}
+}
+@media (max-width:380px){.nav .brand{font-size:0;gap:0}}
