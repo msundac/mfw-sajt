@@ -469,3 +469,25 @@ header.top.open .mobile-menu{display:block!important}
 @media (max-width:860px){.perf-grid{grid-template-columns:1fr}}
 .shot-win{border-color:rgba(255,255,255,.12);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
 .bizstat+details.more{margin-top:20px;border-top:0}
+section{padding-block:72px}
+@media (max-width:700px){section{padding-block:48px}}
+.hero{padding-block:56px 32px}
+.stats-sm{margin-top:40px}
+.sec-head{margin-bottom:32px}
+.trust{padding-block:48px}
+.trust .logo-row{margin-bottom:32px}
+.sys{margin-bottom:40px}
+.bizstat{margin-top:44px}
+details.more{margin-top:20px}
+details.more>summary{margin-top:14px}
+.more-body{padding-top:22px}
+.v2-lead{margin-bottom:28px}
+.v2-vis{margin-bottom:40px}
+.brand-sec .brands{margin:12px 0 36px}
+.statement{margin-bottom:40px}
+.bopts{margin-bottom:40px}
+.final{padding:52px 44px}
+.cat{padding-block:52px}
+.page-hero{padding-block:56px 24px}
+#faq,#demo,#unapredjenja{padding-top:0}
+.perf-grid{align-items:start}
