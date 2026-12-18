@@ -465,3 +465,7 @@ header.top.open .mobile-menu{display:block!important}
 @media (max-width:520px){.wl-q{grid-template-columns:1fr}}
 .trust .logo-row a{display:inline-flex;align-items:center;gap:8px}
 .trust .logo-row .ig{width:.95em;height:.95em;flex:none;opacity:.9}
+.perf-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:860px){.perf-grid{grid-template-columns:1fr}}
+.shot-win{border-color:rgba(255,255,255,.12);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.bizstat+details.more{margin-top:20px;border-top:0}
